@@ -6,6 +6,7 @@ router = DefaultRouter()
 router.register('', CreateCategory)
 
 urlpatterns = [
+    path("", urls, name="all_urls"),
     path("category/", include(router.urls), name="Create_category"),
     path("create_book/", CreateBooks.as_view(), name="create book"),
     path("update_book/<int:pk>", UpdateBookss.as_view(), name="Update book"),

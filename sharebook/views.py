@@ -60,4 +60,17 @@ class UpdateDeleteShare(APIView):
             return Response({"message":"shares not found"}, status=status.HTTP_404_NOT_FOUND)
         share.delete()
         return Response({"message":"share deleted successfully"}, status=status.HTTP_200_OK)
-    
+
+
+
+def urls():
+    print("""
+urlpatterns = [
+    path("category/", include(router.urls), name="Create_category"),
+    path("create_book/", CreateBooks.as_view(), name="create book"),
+    path("update_book/<int:pk>", UpdateBookss.as_view(), name="Update book"),
+    path("create_share/", CreateShowShare.as_view(), name="CreateShowShare"),
+    path("update_share/<int:pk>", UpdateDeleteShare.as_view(), name="UpdateDeleteShare")
+]  
+"""
+)

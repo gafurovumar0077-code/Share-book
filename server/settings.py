@@ -123,7 +123,7 @@ USE_TZ = True
 
 
 DEBUG = False
-ALLOWED_HOSTS = ['5.222.192.224']
+ALLOWED_HOSTS = ["sharebookss.duckdns.org", '5.222.192.224']
 
 STATIC_URL = '/static/'
 STATIC_ROOT = BASE_DIR / 'static'
@@ -169,3 +169,4 @@ SPECTACULAR_SETTINGS = {
     'DESCRIPTION': 'API Documentation',
     'VERSION': '1.0.0',
 }
+CSRF_TRUSTED_ORIGINS = ["https://sharebookss.duckdns.org"]
